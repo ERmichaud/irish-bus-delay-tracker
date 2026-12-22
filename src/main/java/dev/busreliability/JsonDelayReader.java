@@ -27,11 +27,11 @@ public class JsonDelayReader {
             //10000 GREEN - Luas green line
             //10000 RED - Luas red line
             boolean isBus =
-                    routeId.startsWith("1 ") || //dublin bus
-                            routeId.startsWith("2 ") || //bus Éireann
-                            routeId.startsWith("3 ") || //Go-ahead ireland
-                            routeId.startsWith("03C ") || //Go-ahead
-                            routeId.startsWith("WFRD "); //waterford bus Éireann
+                    routeId.startsWith("1_") || //dublin bus
+                            routeId.startsWith("2_") || //bus Éireann
+                            routeId.startsWith("3_") || //Go-ahead ireland
+                            routeId.startsWith("03C_") || //Go-ahead
+                            routeId.startsWith("WFRD_"); //waterford bus Éireann
             if(!isBus) {
                 continue;
             }

@@ -35,7 +35,7 @@ public class StatusController {
         ArrayList<BusDelay> delays = JsonDelayReader.extractDelays(response);
         ArrayList<Integer> delayValues = new ArrayList<>();
         for(BusDelay busDelay : delays) {
-            String busRoute = busDelay.getRouteId().split(" ")[1];
+            String busRoute = busDelay.getRouteId().split("_")[1];
             if(route == null || busRoute.equalsIgnoreCase(route)) {
                 delayValues.add(busDelay.getDelaySeconds());
             }
