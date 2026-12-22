@@ -36,3 +36,14 @@ out/
 
 # Maven build output
 target/
+
+# Local GTFS data
+/data/
+
+# Database backups
+*.dump
+
+# Local enviroment configuration
+.env
+.env.*
+!.env.example
