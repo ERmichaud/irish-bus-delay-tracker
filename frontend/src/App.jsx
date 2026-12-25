@@ -1,9 +1,10 @@
-import { useState } from 'react'
+//import { useState } from 'react'
 
 import './App.css'
 
 
 function App() {
+    /*
   const [delay, setDelay] = useState(null);
   const [predictions, setPredictions] = useState(null)
   const [route, setRoute] = useState('');
@@ -22,8 +23,8 @@ function App() {
 
       setDelay(data.averagePredictedDelayMinutes)
       setPredictions(data.totalPredictions)
-  }
-
+  } */
+    /*
   return (
       <div>
         <h1>Irish Bus Delay Tracker</h1>
@@ -49,7 +50,12 @@ function App() {
           </label>
         </form>
       </div>
-  )
+  ) */
+    return (
+        <main>
+            <h1>Irish Bus Delay Tracker</h1>
+        </main>
+    )
 }
 
 export default App

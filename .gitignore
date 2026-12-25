@@ -42,8 +42,9 @@ target/
 
 # Database backups
 *.dump
+*.backup
 
-# Local enviroment configuration
+# Local environment configuration
 .env
 .env.*
 !.env.example
